@@ -23,6 +23,8 @@ Subnet Mask: `255.255.255.128`
 | PC1 | Delivery | 192.168.40.130 | /25 |
 | PC2 | Delivery | 192.168.40.131 | /25 |
 | Printer | Delivery | 192.168.40.132 | /25 |
+<img width="780" height="665" alt="image" src="https://github.com/user-attachments/assets/cdb126d6-95b6-4d4f-94b6-7599c3099cc2" />
+
 
 ## Testing
   Account PC0 to Delivery PC2 and printer
